@@ -1,0 +1,6 @@
+{
+  "name": "EHAN'S WORLD",
+  "description": "A premium, modern e-commerce single-page application of luxury products with real-time carts, checkouts, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
